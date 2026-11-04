@@ -40,10 +40,10 @@ python -m build
 
 ## Publishing
 
-1. Choose a unique PyPI distribution name and update `pyproject.toml`.
-2. Create a GitHub repository and configure PyPI Trusted Publishing for the repository's `publish.yml` workflow and `pypi` environment.
-3. Tag a release such as `v0.1.0`, then run the publish workflow after verifying the build.
-4. Never put API tokens or credentials in repository files.
+After updating the package version, push the matching tag (for example,
+`v0.1.1`). GitHub Actions verifies the tag, builds the distributions, validates
+them with Twine, and publishes using the repository's `PYPI_API_TOKEN` Actions
+secret. Ordinary branch pushes never publish a release.
 
 ## Limitations
 

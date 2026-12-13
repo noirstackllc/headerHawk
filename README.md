@@ -1,5 +1,7 @@
 # HeaderHawk
 
+[![PyPI](https://img.shields.io/pypi/v/headerhawk-auditor)](https://pypi.org/project/headerhawk-auditor/) [![GitHub](https://img.shields.io/badge/source-GitHub-181717)](https://github.com/noirstackllc/headerHawk)
+
 A small, read-only HTTP security-header and cookie configuration auditor, designed as a portfolio-ready Python package.
 
 > HeaderHawk checks response configuration. It is **not** a penetration test, does not prove exploitability, and its score is not a security certification.
@@ -7,10 +9,14 @@ A small, read-only HTTP security-header and cookie configuration auditor, design
 ## Install
 
 ```bash
-python -m pip install -e '.[dev]'
+pip install headerhawk-auditor
 ```
 
-Once published to PyPI, install using `pip install headerhawk-auditor` (subject to package name availability).
+For development:
+
+```bash
+python -m pip install -e '.[dev]'
+```
 
 ## Usage
 
@@ -51,5 +57,10 @@ This MVP audits one response at a time. It does not crawl, brute-force, exploit,
 
 ## License
 
-Copyright © 2026 Noir Stack LLC. Licensed under the
-[Proprietary Software License — Free Use, No Modification](LICENSE).
+Copyright © 2026 Hira Barton and Noir Stack LLC. Licensed under the
+[Proprietary Software License - Free Use, No Modification](https://github.com/noirstackllc/headerHawk/blob/main/LICENSE).
+
+## Notice
+
+Copyright (c) 2026 Hira Barton and Noir Stack LLC. All rights reserved. See
+[NOTICE](https://github.com/noirstackllc/headerHawk/blob/main/NOTICE).

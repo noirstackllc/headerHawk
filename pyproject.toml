@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "headerhawk-auditor"
-version = "0.1.2"
+version = "0.1.3"
 description = "A lightweight, read-only HTTP security header and cookie auditor"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -26,6 +26,8 @@ headerhawk = "headerhawk.cli:main"
 Homepage = "https://noirstack.com"
 Repository = "https://github.com/noirstackllc/headerHawk"
 Issues = "https://github.com/noirstackllc/headerHawk/issues"
+GitLab = "https://git.noirstack.com/noirstack-public/headerhawk"
+Changelog = "https://github.com/noirstackllc/headerHawk/blob/main/CHANGELOG.md"
 License = "https://github.com/noirstackllc/headerHawk/blob/main/LICENSE"
 Notice = "https://github.com/noirstackllc/headerHawk/blob/main/NOTICE"
 
